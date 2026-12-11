@@ -15,6 +15,9 @@ public class PlayerController : MonoBehaviour
 
     [Header("References")] 
     [SerializeField] private Transform shotPosition;
+
+    [Header("Variables")] 
+    [SerializeField] private float speed;
     
     private Vector2 rawMovement;
     private bool mushShot;
@@ -64,6 +67,8 @@ public class PlayerController : MonoBehaviour
             mushShot = false;
             Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
         }
+        
+        transform.position += new Vector3(rawMovement.x, rawMovement.y, 0) * (Time.deltaTime * speed);
     }
 
     private void OnMove(InputAction.CallbackContext ctx)
