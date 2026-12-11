@@ -242,7 +242,7 @@ MonoBehaviour:
   damageBulletsValue: 10
   shotPrefab: {fileID: 5180853053785714852, guid: c9a79f70f7be99341a31ef44ec4f4e47, type: 3}
   shotPosition: {fileID: 3053520336156844084}
-  shotDelay: 5
+  shotDelay: 1
 --- !u!1 &7990090389493097607
 GameObject:
   m_ObjectHideFlags: 0

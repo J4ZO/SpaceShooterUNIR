@@ -94,4 +94,11 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("BulletEnemy"))
+        {
+            ReduceHealth(-10f);
+        }
+    }
 }

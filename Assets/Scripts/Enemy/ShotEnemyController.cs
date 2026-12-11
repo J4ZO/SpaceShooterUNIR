@@ -15,13 +15,9 @@ public class ShotEnemyController : EnemyController
     void Start()
     {
         StartCoroutine(InstantiateCoroutine());
+        Destroy(gameObject, lifeTime);
     }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    
     
     IEnumerator InstantiateCoroutine()
     {

@@ -13,19 +13,19 @@ public class EnemyController : MonoBehaviour
     [SerializeField] protected float damageCollisionValue = 10f;
     [SerializeField] protected float damageBulletsValue = 10f;
 
-    private void Awake()
+    protected void Awake()
     {
         currentHealth = maxHealth;
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private void Start()
     {
         Destroy(gameObject, lifeTime);
     }
 
     // Update is called once per frame
-    void Update()
+    protected void Update()
     {
         transform.position += Vector3.up * (Time.deltaTime * speed);
     }
