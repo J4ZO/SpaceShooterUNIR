@@ -23,6 +23,7 @@ public class ShotEnemyController : EnemyController
         while (true)
         {
             yield return new WaitForSeconds(shotDelay);
+            AudioManager.Instance.PlayClip(3,0.5f);
             Instantiate(shotPrefab, shotPosition.position, shotPosition.rotation);
         }
     }

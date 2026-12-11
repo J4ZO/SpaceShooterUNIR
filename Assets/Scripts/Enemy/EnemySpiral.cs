@@ -18,6 +18,7 @@ public class EnemySpiral : ShotEnemyController
         while (true)
         {
             yield return new WaitForSeconds(shotDelay);
+            AudioManager.Instance.PlayClip(3,0.5f);
             foreach (var shotPos in shotPositions)
             {
                 Instantiate(shotPrefab, shotPos.position, Quaternion.identity);

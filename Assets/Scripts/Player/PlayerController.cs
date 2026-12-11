@@ -82,6 +82,7 @@ public class PlayerController : MonoBehaviour
     private void OnShot(InputAction.CallbackContext ctx)
     {
         mushShot = true;
+        AudioManager.Instance.PlayClip(3,0.5f);
     }
 
     public void ReduceHealth(float amount)
