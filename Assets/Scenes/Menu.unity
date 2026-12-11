@@ -268,7 +268,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: SPACE ROULETTE
+  m_text: SPACE SHOOTER
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: f8a3db88b1b582945a47e9749044803e, type: 2}
   m_sharedMaterial: {fileID: 6472301834506631785, guid: f8a3db88b1b582945a47e9749044803e, type: 2}
@@ -295,7 +295,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 75.75
+  m_fontSize: 77.55
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -489,14 +489,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 3152751148956923088, guid: 409150a2c2922964fb719aaf95e4f2c7, type: 3}
-      propertyPath: Loop
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3152751148956923088, guid: 409150a2c2922964fb719aaf95e4f2c7, type: 3}
-      propertyPath: m_Resource
-      value: 
-      objectReference: {fileID: 8300000, guid: ca46510fbb8cf5b4c8e3dfff4080cfc6, type: 3}
     - target: {fileID: 3152751148956923088, guid: fec980cc4ff3c4646bd3ee30ccad7b64, type: 3}
       propertyPath: m_Resource
       value: 
@@ -545,6 +537,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3152751148956923088, guid: 409150a2c2922964fb719aaf95e4f2c7, type: 3}
+      propertyPath: Loop
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3152751148956923088, guid: 409150a2c2922964fb719aaf95e4f2c7, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: ca46510fbb8cf5b4c8e3dfff4080cfc6, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1041,7 +1041,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: SPACE ROULETTE
+  m_text: SPACE SHOOTER
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: f8a3db88b1b582945a47e9749044803e, type: 2}
   m_sharedMaterial: {fileID: 6472301834506631785, guid: f8a3db88b1b582945a47e9749044803e, type: 2}
@@ -1068,7 +1068,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 75.75
+  m_fontSize: 77.55
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -1635,8 +1635,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 279.7, y: -188.8}
-  m_SizeDelta: {x: 597, y: 74}
+  m_AnchoredPosition: {x: 303, y: -141}
+  m_SizeDelta: {x: 260, y: 260}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1861437733
 MonoBehaviour:
@@ -1658,7 +1658,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 93adaf625a0936148aef89edb44db251, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 79844951437baba4dad2cf91c2aae3a4, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
