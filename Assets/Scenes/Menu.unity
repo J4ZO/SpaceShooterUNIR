@@ -318,7 +318,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -497,47 +497,51 @@ PrefabInstance:
       propertyPath: m_Resource
       value: 
       objectReference: {fileID: 8300000, guid: ca46510fbb8cf5b4c8e3dfff4080cfc6, type: 3}
-    - target: {fileID: 8542638925379312722, guid: 409150a2c2922964fb719aaf95e4f2c7, type: 3}
+    - target: {fileID: 3152751148956923088, guid: fec980cc4ff3c4646bd3ee30ccad7b64, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: ca46510fbb8cf5b4c8e3dfff4080cfc6, type: 3}
+    - target: {fileID: 8542638925379312722, guid: fec980cc4ff3c4646bd3ee30ccad7b64, type: 3}
       propertyPath: m_Name
       value: AudioManager
       objectReference: {fileID: 0}
-    - target: {fileID: 9117959721301254741, guid: 409150a2c2922964fb719aaf95e4f2c7, type: 3}
+    - target: {fileID: 9117959721301254741, guid: fec980cc4ff3c4646bd3ee30ccad7b64, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1068.1678
       objectReference: {fileID: 0}
-    - target: {fileID: 9117959721301254741, guid: 409150a2c2922964fb719aaf95e4f2c7, type: 3}
+    - target: {fileID: 9117959721301254741, guid: fec980cc4ff3c4646bd3ee30ccad7b64, type: 3}
       propertyPath: m_LocalPosition.y
       value: 718.8526
       objectReference: {fileID: 0}
-    - target: {fileID: 9117959721301254741, guid: 409150a2c2922964fb719aaf95e4f2c7, type: 3}
+    - target: {fileID: 9117959721301254741, guid: fec980cc4ff3c4646bd3ee30ccad7b64, type: 3}
       propertyPath: m_LocalPosition.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 9117959721301254741, guid: 409150a2c2922964fb719aaf95e4f2c7, type: 3}
+    - target: {fileID: 9117959721301254741, guid: fec980cc4ff3c4646bd3ee30ccad7b64, type: 3}
       propertyPath: m_LocalRotation.w
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 9117959721301254741, guid: 409150a2c2922964fb719aaf95e4f2c7, type: 3}
+    - target: {fileID: 9117959721301254741, guid: fec980cc4ff3c4646bd3ee30ccad7b64, type: 3}
       propertyPath: m_LocalRotation.x
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 9117959721301254741, guid: 409150a2c2922964fb719aaf95e4f2c7, type: 3}
+    - target: {fileID: 9117959721301254741, guid: fec980cc4ff3c4646bd3ee30ccad7b64, type: 3}
       propertyPath: m_LocalRotation.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 9117959721301254741, guid: 409150a2c2922964fb719aaf95e4f2c7, type: 3}
+    - target: {fileID: 9117959721301254741, guid: fec980cc4ff3c4646bd3ee30ccad7b64, type: 3}
       propertyPath: m_LocalRotation.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 9117959721301254741, guid: 409150a2c2922964fb719aaf95e4f2c7, type: 3}
+    - target: {fileID: 9117959721301254741, guid: fec980cc4ff3c4646bd3ee30ccad7b64, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 9117959721301254741, guid: 409150a2c2922964fb719aaf95e4f2c7, type: 3}
+    - target: {fileID: 9117959721301254741, guid: fec980cc4ff3c4646bd3ee30ccad7b64, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 9117959721301254741, guid: 409150a2c2922964fb719aaf95e4f2c7, type: 3}
+    - target: {fileID: 9117959721301254741, guid: fec980cc4ff3c4646bd3ee30ccad7b64, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
@@ -545,7 +549,7 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 409150a2c2922964fb719aaf95e4f2c7, type: 3}
+  m_SourcePrefab: {fileID: 100100000, guid: fec980cc4ff3c4646bd3ee30ccad7b64, type: 3}
 --- !u!1 &118656048
 GameObject:
   m_ObjectHideFlags: 0
@@ -653,7 +657,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -760,6 +764,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -1086,7 +1091,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1223,7 +1228,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1311,7 +1316,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1529281440
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -1358,7 +1363,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -5220812810514906118, guid: 2142cff06aabcc24e9ff0fc44a9c3f3f, type: 3}
+  m_Sprite: {fileID: -5220812810514906118, guid: 3480305bc5333d144aaa42d00a6d51b8, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1368,6 +1373,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!4 &1529281441
 Transform:
   m_ObjectHideFlags: 0
@@ -1440,7 +1446,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 555ac6bf452015042b235f472060a53e, type: 3}
+  m_Sprite: {fileID: 21300000, guid: e449d8c5b6a60b04bac10c59a1a8c64a, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1565,7 +1571,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
