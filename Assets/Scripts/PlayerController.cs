@@ -12,6 +12,9 @@ public class PlayerController : MonoBehaviour
 
     [Header("Prefabs")]
     [SerializeField] private GameObject shotPrefab;
+
+    [Header("References")] 
+    [SerializeField] private Transform shotPosition;
     
     private Vector2 rawMovement;
     private bool mushShot;
@@ -38,8 +41,6 @@ public class PlayerController : MonoBehaviour
         move.action.canceled += OnMove;
 
         shot.action.started += OnShot;
-        shot.action.performed += OnShot;
-        shot.action.canceled += OnShot;
     }
 
     private void OnDisable()
@@ -53,8 +54,6 @@ public class PlayerController : MonoBehaviour
         move.action.canceled -= OnMove;
         
         shot.action.started -= OnShot;
-        shot.action.performed -= OnShot;
-        shot.action.canceled -= OnShot;
     }
 
     // Update is called once per frame
@@ -63,7 +62,7 @@ public class PlayerController : MonoBehaviour
         if (mushShot)
         {
             mushShot = false;
-            Instantiate(shotPrefab, transform.position, Quaternion.identity);
+            Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
         }
     }
 
