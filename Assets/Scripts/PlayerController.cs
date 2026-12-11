@@ -18,13 +18,16 @@ public class PlayerController : MonoBehaviour
 
     [Header("Variables")] 
     [SerializeField] private float speed;
+    [SerializeField] private float maxHealth;
+    [SerializeField] private float currentHealth;
+    
     
     private Vector2 rawMovement;
     private bool mushShot;
 
     private void Awake()
     {
-
+        currentHealth  = maxHealth;
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -79,6 +82,16 @@ public class PlayerController : MonoBehaviour
     private void OnShot(InputAction.CallbackContext ctx)
     {
         mushShot = true;
+    }
+
+    public void ReduceHealth(float amount)
+    {
+        currentHealth -= amount;
+
+        if (currentHealth <= 0)
+        {
+            gameObject.SetActive(false);
+        }
     }
 
 }

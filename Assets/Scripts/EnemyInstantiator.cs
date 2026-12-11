@@ -1,9 +1,10 @@
 using UnityEngine;
 using System.Collections;
+using System.Collections.Generic;
 
 public class EnemyInstantiator : MonoBehaviour
 {
-    [SerializeField] private GameObject enemyPrefab;
+    [SerializeField] private List<GameObject> enemyPrefab;
 
     [SerializeField] private float delay;
     
@@ -14,7 +15,7 @@ public class EnemyInstantiator : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        StartCoroutine(InstantiateCoroutine());
+        StartCoroutine(InstantiateCoroutine(0));
     }
 
     // Update is called once per frame
@@ -23,7 +24,7 @@ public class EnemyInstantiator : MonoBehaviour
         
     }
 
-    IEnumerator InstantiateCoroutine()
+    IEnumerator InstantiateCoroutine(int index)
     {
         while (true)
         {
@@ -32,7 +33,7 @@ public class EnemyInstantiator : MonoBehaviour
             float randY = Random.Range(topLeft.position.y, topRight.position.y);
 
             Vector3 instatiantePosition = new Vector3(randX, randY, 0f);
-            Instantiate(enemyPrefab, instatiantePosition, Quaternion.identity);
+            Instantiate(enemyPrefab[index], instatiantePosition, Quaternion.identity);
         }
     }
 }

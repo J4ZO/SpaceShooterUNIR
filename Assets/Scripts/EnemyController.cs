@@ -5,6 +5,7 @@ public class EnemyController : MonoBehaviour
 {
     [SerializeField] private float speed = -10f;
     [SerializeField] private float lifeTime = 10f;
+    [SerializeField] private float damageCollisionValue = 10f;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -21,5 +22,10 @@ public class EnemyController : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D other)
     {
         Destroy(gameObject);
+
+        if (other.CompareTag("Player"))
+        {
+            other.GetComponent<PlayerController>().ReduceHealth(damageCollisionValue);
+        }
     }
 }
