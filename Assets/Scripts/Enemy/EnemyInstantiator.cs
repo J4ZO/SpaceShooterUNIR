@@ -15,7 +15,7 @@ public class EnemyInstantiator : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        StartCoroutine(InstantiateCoroutine(0));
+        StartCoroutine(InstantiateCoroutine());
     }
 
     // Update is called once per frame
@@ -24,16 +24,19 @@ public class EnemyInstantiator : MonoBehaviour
         
     }
 
-    IEnumerator InstantiateCoroutine(int index)
+    IEnumerator InstantiateCoroutine()
     {
         while (true)
         {
             yield return new WaitForSeconds(delay);
+            int indexRandom = Random.Range(0, enemyPrefab.Count);
             float randX = Random.Range(topLeft.position.x, topRight.position.x);
             float randY = Random.Range(topLeft.position.y, topRight.position.y);
 
             Vector3 instatiantePosition = new Vector3(randX, randY, 0f);
-            Instantiate(enemyPrefab[index], instatiantePosition, Quaternion.identity);
+            Instantiate(enemyPrefab[indexRandom], instatiantePosition, Quaternion.identity);
         }
     }
+
+    
 }

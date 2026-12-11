@@ -165,7 +165,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: db8595efe1446b943920378425ff845f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyInstantiator
-  enemyPrefab: {fileID: 8380082183427983227, guid: 99c19c5200f57a94eb5cdb2d6cfbdc85, type: 3}
+  enemyPrefab:
+  - {fileID: 8380082183427983227, guid: 99c19c5200f57a94eb5cdb2d6cfbdc85, type: 3}
+  - {fileID: 7769186989971174254, guid: dd77421c6b307f24abbb017fe0178303, type: 3}
   delay: 5
   topLeft: {fileID: 1783553597}
   topRight: {fileID: 1877123359}
@@ -615,6 +617,8 @@ MonoBehaviour:
   shotPrefab: {fileID: 5180853053785714852, guid: 81cbce19003183d40953703f0cd9ca2d, type: 3}
   shotPosition: {fileID: 1445734696}
   speed: 10
+  maxHealth: 0
+  currentHealth: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
