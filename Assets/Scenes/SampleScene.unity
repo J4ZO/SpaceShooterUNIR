@@ -166,8 +166,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyInstantiator
   enemyPrefab:
-  - {fileID: 8380082183427983227, guid: 99c19c5200f57a94eb5cdb2d6cfbdc85, type: 3}
-  - {fileID: 7769186989971174254, guid: dd77421c6b307f24abbb017fe0178303, type: 3}
+  - {fileID: 56275113079675485, guid: 1fd706cc7672efc43815449298905ba9, type: 3}
   delay: 3
   topLeft: {fileID: 1783553597}
   topRight: {fileID: 1877123359}

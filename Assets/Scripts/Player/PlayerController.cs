@@ -98,7 +98,7 @@ public class PlayerController : MonoBehaviour
     {
         if (other.CompareTag("BulletEnemy"))
         {
-            ReduceHealth(-10f);
+            ReduceHealth(10f);
         }
     }
 }

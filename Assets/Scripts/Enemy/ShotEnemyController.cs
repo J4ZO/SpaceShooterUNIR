@@ -4,13 +4,12 @@ using UnityEngine;
 public class ShotEnemyController : EnemyController
 {
     [Header("Prefabs")]
-    [SerializeField] private GameObject shotPrefab;
+    [SerializeField] protected GameObject shotPrefab;
 
     [Header("Shot")] 
     [SerializeField] private Transform shotPosition;
-    [SerializeField] private float shotDelay;
+    [SerializeField] protected float shotDelay;
     
-    private bool mushShot;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -24,7 +23,7 @@ public class ShotEnemyController : EnemyController
         while (true)
         {
             yield return new WaitForSeconds(shotDelay);
-            Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
+            Instantiate(shotPrefab, shotPosition.position, shotPosition.rotation);
         }
     }
     
