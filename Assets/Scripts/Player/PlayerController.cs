@@ -16,6 +16,7 @@ public class PlayerController : MonoBehaviour
 
     [Header("References")] 
     [SerializeField] private Transform shotPosition;
+    [SerializeField] private GameManager gameManager;
 
     [Header("Variables")] 
     [SerializeField] private float speed;
@@ -85,6 +86,7 @@ public class PlayerController : MonoBehaviour
 
     private void OnShot(InputAction.CallbackContext ctx)
     {
+        if(gameManager.isPaused) return;   
         mushShot = true;
         AudioManager.Instance.PlayClip(3,0.5f);
     }
