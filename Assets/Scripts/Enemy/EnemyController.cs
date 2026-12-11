@@ -41,12 +41,7 @@ public class EnemyController : MonoBehaviour
 
         if (other.CompareTag("BulletPlayer"))
         {
-            currentHealth -= damageBulletsValue;
-            
-            if (currentHealth <= 0)
-            {
-                Destroy(gameObject);
-            }
+            Destroy(gameObject);
         }
     }
 }

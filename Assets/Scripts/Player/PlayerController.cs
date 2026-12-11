@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -20,14 +21,17 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float speed;
     [SerializeField] private float maxHealth;
     [SerializeField] private float currentHealth;
+    public bool IsDead { get; set; }
     
     
     private Vector2 rawMovement;
     private bool mushShot;
+    private Animator _animator;
 
     private void Awake()
     {
         currentHealth  = maxHealth;
+        _animator = GetComponent<Animator>();
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -87,11 +91,12 @@ public class PlayerController : MonoBehaviour
 
     public void ReduceHealth(float amount)
     {
+        _animator.SetTrigger("Hit");
         currentHealth -= amount;
 
         if (currentHealth <= 0)
         {
-            gameObject.SetActive(false);
+            AnimateDeath();
         }
     }
 
@@ -101,5 +106,20 @@ public class PlayerController : MonoBehaviour
         {
             ReduceHealth(10f);
         }
+    }
+    
+    private void AnimateDeath()
+    {
+        StartCoroutine(WaitToDestroy());
+    }
+
+    IEnumerator WaitToDestroy()
+    {
+        speed = 0f;
+        _animator.SetBool("IsDead", true);
+        yield return new WaitForSeconds(1f);
+        gameObject.SetActive(false);
+        currentHealth = 0f;
+        IsDead = true;
     }
 }
